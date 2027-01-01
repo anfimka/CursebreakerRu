@@ -48,16 +48,14 @@ def main():
     for name, folder in packages.items():
         dest = args.output / (name+".zip")
         with ZipFile(dest, "x", ZIP_DEFLATED) as z:
-            z.write(ROOT / "LICENSE-ModLocalization.txt", name+"/LICENSE-ModLocalization.txt")
-            if name == "CursebreakerRu":
-                z.write(ROOT / "THIRD_PARTY.md", name+"/THIRD_PARTY.md")
+            z.write(ROOT / "LICENSE-ModLocalization.txt", "LICENSE-ModLocalization.txt")
+            z.write(ROOT / "THIRD_PARTY.md", "THIRD_PARTY.md")
             for file in PACKAGES[name]:
-                z.write(folder / file, name+"/"+file)
+                z.write(folder / file, f"{name}/{file}")
         with ZipFile(dest) as z:
-            files = PACKAGES[name] + ["LICENSE-ModLocalization.txt"]
-            if name == "CursebreakerRu":
-                files.append("THIRD_PARTY.md")
-            if z.testzip() or set(z.namelist()) != {name+"/"+file for file in files}:
+            expected = [f"{name}/{file}" for file in PACKAGES[name]]
+            expected.extend(["LICENSE-ModLocalization.txt", "THIRD_PARTY.md"])
+            if z.testzip() is not None or sorted(z.namelist()) != sorted(expected):
                 raise ValueError(dest)
         digests.append(hashlib.sha256(dest.read_bytes()).hexdigest()+"  "+dest.name)
     (args.output/"SHA256SUMS.txt").write_text("\n".join(digests)+"\n", encoding="ascii")
