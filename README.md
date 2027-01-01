@@ -6,6 +6,10 @@
 
 **Можно играть без модов.** Если вы установите поддерживаемые моды, их подсказки тоже будут на русском.
 
+> **Настоятельно рекомендую установить [WiderTooltips](https://github.com/anfimka/CursebreakerMods/blob/main/mods/BetterUI/README.ru.md).** Русский текст может не помещаться в стандартные подсказки. Этот модуль BetterUI по умолчанию увеличивает ширину подсказок предметов, способностей и черт на 20%.
+>
+> Модуль можно установить отдельно. При закрытой игре скачайте [WiderTooltips.dll](https://github.com/anfimka/CursebreakerMods/raw/refs/heads/main/mods/BetterUI/dist/BetterUI/WiderTooltips.dll) и положите файл в папку `BepInEx/plugins/BetterUI/`. Если папки нет, создайте её.
+
 ## Установка на Windows
 
 1. Закройте игру. В библиотеке Steam нажмите правой кнопкой на игру и выберите **Управление → Просмотреть локальные файлы**. В открывшейся папке находится `Cursebreaker.exe`.
