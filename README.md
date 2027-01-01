@@ -1,51 +1,48 @@
-# Русификатор Cursebreaker
+# The Black Grimoire: Cursebreaker — русификатор
 
-[Все моды](https://github.com/anfimka/CursebreakerMods/blob/main/README.ru.md) · [Скачать файлы](dist/CursebreakerRu/) · [Перевести моды на другой язык](https://github.com/anfimka/CursebreakerMods/blob/main/localization/TRANSLATING.ru.md)
+[Скачать ZIP](https://github.com/anfimka/CursebreakerRu/archive/refs/heads/main.zip) · [Версии](https://github.com/anfimka/CursebreakerRu/releases) · [Сообщить об ошибке](https://github.com/anfimka/CursebreakerRu/issues)
 
-Русский перевод The Black Grimoire: Cursebreaker с исправлениями терминологии, подсказок и описаний механик. Моды устанавливаются по желанию.
+Русский перевод игры с уточнёнными описаниями способностей, предметов и черт. Названия характеристик в подсказках согласованы с окном персонажа. В перевод добавлено 95 записей, ещё 1 560 исправлено. Вычитка продолжается.
 
-**Оригинальный плагин и основа перевода** — [SamhainGhost](https://boosty.to/samhainghost), [версия 1 от 25.10.2026](https://boosty.to/samhainghost/posts/3c6df6bc-2367-44f6-af28-725c780ada32?share=post_link).
+**Можно играть без модов.** Если вы установите поддерживаемые моды, их подсказки тоже будут на русском.
 
-С разрешения SamhainGhost мы продолжаем работу над переводом и выпускаем обновления с оригинальным плагином и доработанным словарём игры.
+## Установка на Windows
 
-**Вычитка, дополнения, перевод модов и разработка ModLocalization** — Black Grimoire Mods contributors.
+1. Закройте игру. В библиотеке Steam нажмите правой кнопкой на игру и выберите **Управление → Просмотреть локальные файлы**. В открывшейся папке находится `Cursebreaker.exe`.
+2. Если у вас ещё нет BepInEx 5, скачайте [BepInEx для Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip). Распакуйте его рядом с `Cursebreaker.exe`, запустите игру один раз и закройте её.
+3. Откройте скачанный ZIP русификатора. Внутри папки `CursebreakerRu-main` откройте `dist` и скопируйте оттуда **папку `CursebreakerRu` целиком** в `BepInEx/plugins/`. Если скачали `CursebreakerRu.zip` из раздела Releases, нужная папка лежит прямо в архиве.
+4. Запустите игру. Перевод включится автоматически.
 
-В текущем словаре 24 627 записей. По сравнению с исходной версией добавлено 95 и изменено 1 560 записей. Вычитка продолжается.
+Если меню осталось на английском, проверьте расположение файлов. Между `plugins` и `CursebreakerRu` не должно быть дополнительной папки.
 
-## Требования
+```text
+BepInEx/plugins/CursebreakerRu/
+├── CursebreakerRu.dll
+├── ru_localization.json
+├── ModLocalization.dll
+└── Mods/
+```
 
-Для установки нужен BepInEx. В проекте проверена версия 5.4.23.6.
+## Поддерживаемые моды
 
-## Установка
+[Моды устанавливаются отдельно](https://github.com/anfimka/CursebreakerMods/blob/main/README.ru.md). Перевод для них уже входит в русификатор.
 
-Закройте игру. Скачайте **CursebreakerRu.zip** в разделе [Releases](https://github.com/anfimka/CursebreakerRu/releases) и распакуйте в `BepInEx/plugins/`. При установке из исходников скопируйте папку [CursebreakerRu](dist/CursebreakerRu/) из `dist/` в `BepInEx/plugins/`. Внутри должны находиться две DLL, файл ru_localization.json и папка Mods. Плагин `CursebreakerRu.dll` читает перевод из соседнего `ru_localization.json`.
+| Мод | Что переведено |
+| --- | --- |
+| [BetterUI](https://github.com/anfimka/CursebreakerMods/blob/main/mods/BetterUI/README.ru.md) | Характеристики, подсказки предметов, способностей и черт, подробности под левым Shift |
+| [BuffsReworked](https://github.com/anfimka/CursebreakerMods/blob/main/mods/BuffsReworked/README.ru.md) | Описания усилений, длительность и бонусы за убийства |
+| [GatheringSpeed](https://github.com/anfimka/CursebreakerMods/blob/main/mods/GatheringSpeed/README.ru.md) | Описания настроек добычи. Имена параметров остаются английскими |
 
-## Поддержка модов
+KeepInventory работает на любом языке и не добавляет надписей. Если игра уже на русском, а подсказки модов остались на английском, убедитесь, что рядом с `ModLocalization.dll` есть папка `Mods` со словарями. Для всех модов достаточно одной копии этой DLL.
 
-Вместе с переводом игры устанавливаются `ModLocalization.dll` и папка `Mods/`. Их можно использовать самостоятельно для перевода модов. В таком случае текст основной игры останется английским. Перезапустите игру после изменения словарей.
+## Обновление и удаление
 
-| Словарь | Назначение |
-|---|---|
-| Common.json | Общие характеристики, единицы измерения и время |
-| BetterUI.json | Подсказки, подробности под Shift, крафт и описания настроек |
-| BuffsReworked.json | Описания усилений, таймеров и бонусов |
-| GatheringSpeed.json | Описания настроек добычи |
+Закройте игру. Для обновления замените папку `BepInEx/plugins/CursebreakerRu` новой версией. Если вы правили перевод вручную, сначала сохраните свою копию вне папки игры.
 
-Моды устанавливаются по желанию. KeepInventory не добавляет собственных надписей. Секции, имена параметров и журнал BepInEx остаются на английском. Модули обращаются за переводом при первом использовании, поэтому словари отсутствующих модов не читаются. При отсутствии ключа выводится английская строка. Значения из словаря игры могут дополнительно обрабатываться исходным плагином.
+Для удаления уберите папку `CursebreakerRu` из `plugins`. Остальные моды можно оставить.
 
-## Проверка и выпуск
+## Авторы и благодарности
 
-Выполните из корня проекта в Python 3.10 или новее.
+Спасибо [SamhainGhost](https://boosty.to/samhainghost) за [оригинальный русификатор v1](https://boosty.to/samhainghost/posts/3c6df6bc-2367-44f6-af28-725c780ada32?share=post_link) и разрешение продолжить его поддержку. Команда Black Grimoire Mods дорабатывает перевод игры, развивает ModLocalization и переводит моды.
 
-    python -X utf8 tools/verify.py
-    python tools/release.py
-
-Первая команда проверяет исходную DLL, словарь игры, ключи и подстановки перевода модов. Вторая сверяет состав папки установки. Игра и исходники модов не требуются. Файл tools/keys.json описывает ожидаемые ключи и разметку текущей версии модов.
-
-Для выпуска запустите Prepare draft release в GitHub Actions с новым тегом. Проверьте собранный черновик перед публикацией. Для локальной упаковки в новую папку используйте команду python tools/release.py --output release.
-
-## Обновление и исходники
-
-Перед обновлением закройте игру и сохраните собственные правки вне plugins. Замените папку CursebreakerRu новой версией. Для удаления уберите эту папку при закрытой игре.
-
-[Исходники ModLocalization](https://github.com/anfimka/CursebreakerMods/tree/main/localization/modules/ModLocalization) и [словари модов](dist/CursebreakerRu/Mods/) доступны по [MIT](LICENSE-ModLocalization.txt). Оригинальная DLL и [доработанный словарь игры](dist/CursebreakerRu/ru_localization.json) имеют [отдельные условия распространения](THIRD_PARTY.md). Исходников оригинальной DLL в проекте нет.
+[Как помочь с переводом](CONTRIBUTING.md) · [Условия распространения](THIRD_PARTY.md)
