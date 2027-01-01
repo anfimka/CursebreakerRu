@@ -23,4 +23,4 @@ jobs:
           TAG: ${{ inputs.tag }}
         run: |
           [[ "$TAG" =~ ^[a-zA-Z0-9][a-zA-Z0-9._-]*$ ]] || exit 1
-          gh release create "$TAG" release/* --target "$GITHUB_SHA" --draft --title "$TAG" --notes "Распакуйте папку CursebreakerRu в BepInEx/plugins/ при закрытой игре. Перевод доработан с помощью ChatGPT **Astra 6.3**."
+          gh release create "$TAG" release/* --target "$GITHUB_SHA" --draft --title "$TAG" --notes "Закройте игру. Установите [BepInEx 5 для Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip), если его ещё нет. Перенесите папку CursebreakerRu из CursebreakerRu.zip в BepInEx/plugins/. [Инструкция](https://github.com/anfimka/CursebreakerRu#установка-на-windows). Оригинальный русификатор создал **SamhainGhost**. **anfimka** дорабатывает перевод и добавляет поддержку модов с помощью ChatGPT **Astra 6.3**."
