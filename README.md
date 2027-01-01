@@ -1,6 +1,6 @@
 # The Black Grimoire: Cursebreaker — русификатор
 
-[Русификатор на GitHub Releases](https://github.com/anfimka/CursebreakerRu/releases) · [Скачать BepInEx 5 для Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip) · [Сообщить об ошибке](https://github.com/anfimka/CursebreakerRu/issues)
+[Скачать CursebreakerRu.zip](https://github.com/anfimka/CursebreakerRu/releases/latest/download/CursebreakerRu.zip) · [Скачать BepInEx 5 для Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip) · [Сообщить об ошибке](https://github.com/anfimka/CursebreakerRu/issues)
 
 Русский перевод игры с уточнёнными описаниями способностей, предметов и черт. Названия характеристик в подсказках согласованы с окном персонажа. Вычитка продолжается.
 
@@ -10,7 +10,7 @@
 
 1. Закройте игру. В библиотеке Steam нажмите правой кнопкой на игру и выберите **Управление → Просмотреть локальные файлы**. В открывшейся папке находится `Cursebreaker.exe`.
 2. Если у вас ещё нет BepInEx 5, скачайте [BepInEx для Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip). Распакуйте содержимое архива в папку игры. Файл `winhttp.dll` должен лежать рядом с `Cursebreaker.exe`. Запустите игру один раз и закройте её.
-3. В разделе [Releases](https://github.com/anfimka/CursebreakerRu/releases) откройте **Assets** последней версии и скачайте **CursebreakerRu.zip**.
+3. Скачайте [CursebreakerRu.zip](https://github.com/anfimka/CursebreakerRu/releases/latest/download/CursebreakerRu.zip) из [Releases](https://github.com/anfimka/CursebreakerRu/releases).
 4. Перетащите папку `CursebreakerRu` из архива в `BepInEx/plugins/`.
 5. Запустите игру. Перевод включится автоматически.
 
@@ -56,6 +56,6 @@ KeepInventory работает на любом языке и не добавля
 
 Спасибо [SamhainGhost](https://boosty.to/samhainghost) за [оригинальный русификатор v1](https://boosty.to/samhainghost/posts/3c6df6bc-2367-44f6-af28-725c780ada32?share=post_link) и разрешение продолжить его поддержку.
 
-**anfimka** дорабатывает перевод игры, переводит моды и развивает ModLocalization. В вычитке, переводе, разработке и тестировании помогал ChatGPT (Codex).
+**anfimka** дорабатывает перевод игры, переводит моды и развивает ModLocalization. ИИ-помощник проекта — **Astra 6.3**. В вычитке, разработке и тестировании также помогал ChatGPT (Codex).
 
 [Как помочь с переводом](CONTRIBUTING.md) · [Условия распространения](THIRD_PARTY.md)
