@@ -23,4 +23,4 @@ jobs:
           TAG: ${{ inputs.tag }}
         run: |
           [[ "$TAG" =~ ^[a-zA-Z0-9][a-zA-Z0-9._-]*$ ]] || exit 1
-          gh release create "$TAG" release/* --target "$GITHUB_SHA" --draft --title "$TAG" --notes "Распакуйте папку CursebreakerRu в BepInEx/plugins/ при закрытой игре. ИИ-помощник проекта — Astra 6.3."
+          gh release create "$TAG" release/* --target "$GITHUB_SHA" --draft --title "$TAG" --notes "Распакуйте папку CursebreakerRu в BepInEx/plugins/ при закрытой игре. Перевод доработан с помощью ChatGPT **Astra 6.3**."

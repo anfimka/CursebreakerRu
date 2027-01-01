@@ -56,6 +56,6 @@ KeepInventory работает на любом языке и не добавля
 
 Спасибо [SamhainGhost](https://boosty.to/samhainghost) за [оригинальный русификатор v1](https://boosty.to/samhainghost/posts/3c6df6bc-2367-44f6-af28-725c780ada32?share=post_link) и разрешение продолжить его поддержку.
 
-**anfimka** дорабатывает перевод игры, переводит моды и развивает ModLocalization. ИИ-помощник проекта — **Astra 6.3**. В вычитке, разработке и тестировании также помогал ChatGPT (Codex).
+**anfimka** дорабатывает перевод игры и добавляет поддержку модов с помощью ChatGPT **Astra 6.3**.
 
 [Как помочь с переводом](CONTRIBUTING.md) · [Условия распространения](THIRD_PARTY.md)
