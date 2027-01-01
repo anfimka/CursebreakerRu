@@ -1,6 +1,6 @@
 # The Black Grimoire: Cursebreaker — русификатор
 
-[Скачать русификатор (ZIP)](https://github.com/anfimka/CursebreakerRu/archive/refs/heads/main.zip) · [Скачать BepInEx 5 для Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip) · [Сообщить об ошибке](https://github.com/anfimka/CursebreakerRu/issues)
+[Русификатор на GitHub Releases](https://github.com/anfimka/CursebreakerRu/releases) · [Скачать BepInEx 5 для Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip) · [Сообщить об ошибке](https://github.com/anfimka/CursebreakerRu/issues)
 
 Русский перевод игры с уточнёнными описаниями способностей, предметов и черт. Названия характеристик в подсказках согласованы с окном персонажа. Вычитка продолжается.
 
@@ -10,8 +10,9 @@
 
 1. Закройте игру. В библиотеке Steam нажмите правой кнопкой на игру и выберите **Управление → Просмотреть локальные файлы**. В открывшейся папке находится `Cursebreaker.exe`.
 2. Если у вас ещё нет BepInEx 5, скачайте [BepInEx для Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip). Распакуйте содержимое архива в папку игры. Файл `winhttp.dll` должен лежать рядом с `Cursebreaker.exe`. Запустите игру один раз и закройте её.
-3. Откройте скачанный ZIP русификатора. Внутри папки `CursebreakerRu-main` откройте `dist` и скопируйте оттуда **папку `CursebreakerRu` целиком** в `BepInEx/plugins/`. Если скачали `CursebreakerRu.zip` из раздела [Releases](https://github.com/anfimka/CursebreakerRu/releases), нужная папка лежит прямо в архиве.
-4. Запустите игру. Перевод включится автоматически.
+3. В разделе [Releases](https://github.com/anfimka/CursebreakerRu/releases) откройте **Assets** последней версии и скачайте **CursebreakerRu.zip**.
+4. Перетащите папку `CursebreakerRu` из архива в `BepInEx/plugins/`.
+5. Запустите игру. Перевод включится автоматически.
 
 Если меню осталось на английском, проверьте расположение файлов. Между `plugins` и `CursebreakerRu` не должно быть дополнительной папки.
 
@@ -37,7 +38,7 @@ KeepInventory работает на любом языке и не добавля
 
 ## Обновление и удаление
 
-Закройте игру. Для обновления замените папку `BepInEx/plugins/CursebreakerRu` новой версией. Если вы правили перевод вручную, сначала сохраните свою копию вне папки игры.
+Закройте игру. Если вы правили перевод вручную, сохраните свою копию вне папки игры. Скачайте новый **CursebreakerRu.zip** из [Releases](https://github.com/anfimka/CursebreakerRu/releases) и замените папку `CursebreakerRu` в `BepInEx/plugins/`.
 
 Для удаления уберите папку `CursebreakerRu` из `plugins`. Остальные моды можно оставить.
 
