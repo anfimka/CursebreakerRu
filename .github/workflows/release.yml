@@ -1,0 +1,26 @@
+name: Prepare draft release
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: New release tag
+        required: true
+        type: string
+permissions:
+  contents: write
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 tools/verify.py
+      - run: python3 tools/release.py --output release
+      - name: Create a draft for review
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          [[ "$TAG" =~ ^[a-zA-Z0-9][a-zA-Z0-9._-]*$ ]] || exit 1
+          gh release create "$TAG" release/* --target "$GITHUB_SHA" --draft --title "$TAG" --notes "Распакуйте папку CursebreakerRu в BepInEx/plugins/ при закрытой игре."

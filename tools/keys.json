@@ -1,0 +1,430 @@
+{
+  "BetterUI.json": {
+    "AbilityAStrikeFromBehindDealsFixed": [],
+    "AbilityBlocksOneHitTheSoonerYou": [],
+    "AbilityConvertsHalfYourCurrentHealthInto": [],
+    "AbilityCreatesAStationaryBlizzardAtThe": [],
+    "AbilityDealsMagicDamageAndSlowsThe": [],
+    "AbilityDealsMagicDamageOnImpactThe": [],
+    "AbilityHitsEnemiesAroundTheTargetEach": [],
+    "AbilityHitsTheAreaAroundTheTarget": [],
+    "AbilityPreventsOneStunRootSlowOr": [],
+    "AbilityProcessesOneUnitOfRawMaterial": [],
+    "AbilityRainsIceProjectilesOnEnemiesEach": [],
+    "AbilityRootsDealMagicDamageAndPrevent": [],
+    "AbilityStrikesNearbyEnemiesWithLightning": [],
+    "AbilityStunsTheTargetAndBrieflyLowers": [],
+    "AbilityTeleportsYouHomeOrToAn": [],
+    "AbilityTheShorterCooldownAppliesOnlyTo": [],
+    "AbilityThrowsASnowballThatDealsMinor": [],
+    "AbilityThrowsPowderThatDamagesTheTarget": [],
+    "ActualDamageDependsOnTheRoll": [
+      "\n"
+    ],
+    "Adds15ChancesIn101About": [],
+    "AfterCombatYourPerkRestoresUp": [
+      "\n"
+    ],
+    "AllDefences": [],
+    "AllyHealing": [],
+    "AlsoAppliesToTheStarting300": [],
+    "Amount": [],
+    "AnActiveEffectDoublesAccuracyIndoors": [
+      "\n"
+    ],
+    "AnActiveEffectDoublesTheDamage": [
+      "\n"
+    ],
+    "AnActiveEffectSetsSpeedTo": [
+      "\n"
+    ],
+    "AnExtraRollWhenDiggingRegardless": [],
+    "AnvilBonus": [
+      "\n",
+      "\n",
+      "<color=green>",
+      "</color>"
+    ],
+    "AppliesToNormalWeaponAttacks": [],
+    "Archery": [],
+    "ArrowDamage": [],
+    "Attack": [],
+    "AutocastHelp": [],
+    "Average": [],
+    "AveragePerSecondWithoutTheTrait": [],
+    "BarGapHelp": [],
+    "BarSizeHelp": [],
+    "BaseChance": [],
+    "BaseDamage": [],
+    "BaseRating2Modifier": [
+      "\n"
+    ],
+    "BaseRoutes": [],
+    "BaseSpellDamage1252": [],
+    "BasedOnActualDamageDealtCapped": [],
+    "BasedOnTheOriginalDamageRounded": [],
+    "BasedOnXPForCookingFish": [],
+    "Beasts": [],
+    "Bleeding": [],
+    "BleedingDeals50OfBaseDamage": [],
+    "BothTiersTogetherAdd30To": [],
+    "BothTiersTogetherReduceTheBase": [],
+    "Burning": [],
+    "ChainLightningRadius": [],
+    "ChainRadius": [],
+    "ChanceDependsOnSkillLevelTool": [],
+    "ChancePerFishingSpot": [],
+    "ChanceToFindAHerb": [],
+    "CheckedAgainstTheTargetSDefence": [
+      "\n"
+    ],
+    "ChoppingSpruceAndOakGivesAn": [],
+    "ComparisonHeader": [
+      "<color=yellow>",
+      "</color>"
+    ],
+    "CookingXP": [],
+    "CottonUsed": [],
+    "CriticalStrikeChance": [],
+    "Critters": [],
+    "CurrentShards": [],
+    "DamageBoost": [],
+    "DamageIsMultipliedBy15": [
+      "\n"
+    ],
+    "DamageModifierAgainst": [],
+    "DamagePerHit": [],
+    "DamagePerTick": [],
+    "DamageReflected": [],
+    "DamageTaken": [],
+    "DamageToEnemies": [],
+    "DamageUnit": [],
+    "Defence": [],
+    "DefenceRating": [],
+    "DistanceMultiplier": [],
+    "Each10SOfWorkTakes": [
+      "\n"
+    ],
+    "EachAttemptRollsForResourcesAgain": [],
+    "EachBarConsumesTheMaterialsIn": [],
+    "EffectSizeHelp": [],
+    "EligibleEquipmentOnlyExceptionalItemsHave": [],
+    "EnergyPrefix": [],
+    "EquipmentDamageGains1Plus1": [],
+    "EquippingAShieldRestoresHealth": [],
+    "EquippingAShieldTemporarilyIncreasesYour": [],
+    "ExceptionalQualityChance": [],
+    "ExtraAcorns": [],
+    "ExtraGatheringAttempts": [],
+    "ExtraRoutes": [],
+    "Firewood": [],
+    "FirstHitRadius": [],
+    "FirstRadius": [],
+    "FishDishesKeepYouFullLonger": [],
+    "FishingXP": [],
+    "ForBladesBattleaxesAndHammers": [],
+    "ForBowAttacks": [],
+    "FurnitureOnLearning": [],
+    "GatheringTime": [],
+    "HalfThePotionSStrengthIncluding": [],
+    "HealingBlocked": [],
+    "HealingFormula": [],
+    "HealingFromMana": [],
+    "HealingFromPotion": [],
+    "HealingIsBlocked": [
+      "\n"
+    ],
+    "HealingIsHalved": [
+      "\n"
+    ],
+    "HealingIsTemporarilyBlocked": [
+      "\n"
+    ],
+    "HealingMultiplier": [],
+    "HealingPerSecond": [],
+    "HealingPreview": [
+      "\n",
+      "{0}",
+      "{1}"
+    ],
+    "HealingReceivedIsHalved": [
+      "\n"
+    ],
+    "HealingSpellBonus": [],
+    "HealthCap": [],
+    "HealthLost": [],
+    "HealthPerInterval": [],
+    "HealthPerTick": [],
+    "HealthPool": [
+      "{0}",
+      "{1}"
+    ],
+    "HealthRegenerationIsTemporarilyBlocked": [],
+    "HealthRestored": [],
+    "HealthUnitPeriod": [],
+    "HighMaterial": [],
+    "Hits": [],
+    "HomeBoth": [],
+    "HomeFast": [],
+    "HomeNormal": [],
+    "IconGapHelp": [],
+    "IncludesThe15OreGathering": [],
+    "IncludesThe50HealingReduction": [
+      "\n"
+    ],
+    "IncludesTheOutOfCombatMovement": [
+      "\n"
+    ],
+    "IncludesThePerkThatDoublesHealing": [
+      "\n"
+    ],
+    "IncludesTripleFishingXP": [],
+    "Interval": [],
+    "ItemValueRisesBy25Only": [],
+    "KnockBackUndead": [],
+    "Knockback": [],
+    "LeftShiftForDetails": [],
+    "LevelAbbreviated": [],
+    "LevelParenthesis": [],
+    "LevelShort": [],
+    "LifeSteal": [],
+    "LowMaterial": [],
+    "ManaDrain": [],
+    "ManaFromPotion": [],
+    "ManaPerSecond": [],
+    "ManaPerSecondFractionsCarryOver": [
+      "\n"
+    ],
+    "ManaPool": [
+      "{0}",
+      "{1}",
+      "\n"
+    ],
+    "ManaRefundRule": [],
+    "MaterialProduct": [],
+    "MaxHealth": [],
+    "MeleeProtectionFor5S": [],
+    "Minimum": [],
+    "Minimum1BeforeHealingPenalties": [],
+    "Multiplier125": [],
+    "Multiplier150": [],
+    "Multiplier200": [],
+    "Multiplier50": [],
+    "NextBonus": [
+      "{0}",
+      "{1}"
+    ],
+    "Of100Restores10Every10": [
+      "\n"
+    ],
+    "OfMaximumHealthRoundedDown": [],
+    "OfNormal": [],
+    "OfTheUsualTime": [],
+    "OneInFifteen": [],
+    "OneItem": [],
+    "OneRollPerFishingSpotIn": [],
+    "OnlyForRecipesWithoutAFixed": [],
+    "OnlySpeedsUpHomecomingForOne": [],
+    "OpeningDamage": [],
+    "OutOfCombat": [],
+    "Output": [],
+    "PathfinderIncreasesSpeedOutOfCombat": [],
+    "PerHit": [],
+    "PerOperationMaterialLevel": [],
+    "PointsAddedBeforeTheDamageRoll": [
+      "\n"
+    ],
+    "Poison": [],
+    "PoisonAttackRule": [],
+    "PoisonChance": [],
+    "PoisonDamagePerTick": [],
+    "PoisonOver5S": [],
+    "PoisonPerSecond": [],
+    "PotionDuration": [],
+    "PotionEffectDuration": [],
+    "ProcChance": [],
+    "ProjectileDamage": [],
+    "Projectiles": [],
+    "Radius": [],
+    "RateWithTick": [],
+    "Recovery": [],
+    "RegenPrefix": [],
+    "RegenerationIsTemporarilyBlocked": [],
+    "RegenerationTriggersEvery75S": [],
+    "ReplacesFirstTier": [],
+    "ResourceLevel": [],
+    "ResourceSupply": [],
+    "RolledPerUnitOfMaterialStarts": [],
+    "RolledSeparatelyEachTimeYouReceive": [],
+    "Root": [],
+    "RunningSpeed": [],
+    "SWithTheTrait": [],
+    "SatietyDuration": [],
+    "SearchDistance": [],
+    "SearchRadius": [],
+    "SecondsClosing": [],
+    "SecondsEnd": [],
+    "SelfDamage": [],
+    "SelfHealingBlocked": [],
+    "SelfRoot": [],
+    "ShardLifetime": [],
+    "ShieldDistance": [],
+    "SkillBonus": [],
+    "SkillLevel": [],
+    "SkillXPGained": [],
+    "Slow": [],
+    "SpeedBoost": [],
+    "SpruceUpTo400MWillow": [],
+    "StartingXP": [],
+    "StartsAt02ManaPer": [],
+    "StartsAt1AndIncreasesBy": [],
+    "StatPrefix": [
+      "\n"
+    ],
+    "Stun": [],
+    "StunUndead": [],
+    "TakingThisTraitCostsHalfYour": [],
+    "TargetDefences": [],
+    "TargetHealing": [],
+    "TargetManaPerSecond": [],
+    "TargetMeleeProtection": [],
+    "TargetRangedProtection": [],
+    "TargetSpeed": [],
+    "TargetSpellResistance": [],
+    "TheGameComparesYourDefenceRoll": [
+      "\n"
+    ],
+    "TheGameRoundsHealthPerTick": [],
+    "TheIncreaseDependsOnHowHealth": [],
+    "TheIncreaseIsRoundedDownThe": [],
+    "TheNewPathfinderBonusReplacesThe": [],
+    "TheSecondHitFollowsAfter0": [],
+    "TheSpellSRequiredLevelAdds": [
+      "\n"
+    ],
+    "ThreeItems": [],
+    "TooltipWidthHelp": [],
+    "TotalAccuracy": [],
+    "TwoItems": [],
+    "Undead": [],
+    "UnitsS": [],
+    "UnlocksThrowBlightpowderAHitReduces": [],
+    "WalkingIsSlower": [
+      "\n"
+    ],
+    "Weakness": [],
+    "WithABowAtMaximumRange": [
+      "\n"
+    ],
+    "WithACrossbowAtCloseRange": [
+      "\n"
+    ],
+    "WoodcuttingTakes": [],
+    "WoodcuttingTime": [],
+    "Worms": [],
+    "XPBeforeBonuses": [],
+    "XPOnSuccess": [],
+    "XPWithBonuses": [],
+    "YouDealMoreDamageToEnemies": [],
+    "YourPerkAdds10AgainstTargets": [
+      "\n"
+    ],
+    "YourPerkAdds1HPPer": [
+      "\n"
+    ],
+    "YourPerkAdds50Outdoors": [
+      "\n"
+    ],
+    "YourPerkCapsHealthAtHalf": [
+      "\n"
+    ],
+    "YourPerkDrains1HPEvery": [
+      "\n"
+    ],
+    "YourPerkMultipliesDamageAgainstNPCs": [
+      "\n"
+    ],
+    "YourPerkSkipsTheUsualDefence": []
+  },
+  "BuffsReworked.json": {
+    "APrayerChantThatHelpsAgainst": [
+      "\n",
+      "\n"
+    ],
+    "ArrowsAndCrossbowBoltsDealExtra": [],
+    "BarnsySLiquorSetsTargetsOn": [],
+    "EachLevelAboveTheFirstIncreases": [],
+    "InMelee": [],
+    "IncreasesManaRestoration": [],
+    "IncreasesMeleeAndRangedProtection": [],
+    "IncreasesMeleeDamage": [],
+    "IncreasesRangedDamage": [],
+    "IncreasesSpellResistance": [],
+    "KillGrowth": [
+      "{0}",
+      "{1}"
+    ],
+    "KillRefresh": [
+      "{0}",
+      "{1}"
+    ],
+    "KillStatus": [
+      "{0}",
+      "{1}",
+      "{2}",
+      "\n",
+      "{3}",
+      "{4}"
+    ],
+    "KillTrait": [
+      "{0}",
+      "{1}",
+      "{2}",
+      "{3}"
+    ],
+    "Remaining": [],
+    "SorceryDurationRule": [],
+    "WithARangedAttack": [],
+    "WithMagic": []
+  },
+  "Common.json": {
+    "AttackInterval": [],
+    "CastTime": [],
+    "Cooldown": [],
+    "CriticalStrike": [],
+    "Damage": [],
+    "DamageVsUndead": [],
+    "Duration": [],
+    "Energy": [],
+    "EnergyCost": [],
+    "HPEvery": [],
+    "Healing": [],
+    "Health": [],
+    "HealthRegeneration": [],
+    "Level": [],
+    "Mana": [],
+    "ManaCost": [],
+    "ManaRestoration": [],
+    "MeleeAccuracy": [],
+    "MeleeDamage": [],
+    "MeleeProtection": [],
+    "MetresSuffix": [],
+    "MovementSpeed": [],
+    "Range": [],
+    "RangedAccuracy": [],
+    "RangedDamage": [],
+    "RangedProtection": [],
+    "RateSuffix": [],
+    "SecondsPeriod": [],
+    "SecondsSuffix": [],
+    "SpellAccuracy": [],
+    "SpellDamage": [],
+    "SpellResistance": []
+  },
+  "GatheringSpeed.json": {
+    "AlchemyHelp": [],
+    "LimitHelp": [],
+    "RateHelp": [],
+    "TunnelHelp": []
+  }
+}
