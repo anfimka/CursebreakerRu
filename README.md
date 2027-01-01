@@ -37,8 +37,7 @@ BepInEx/plugins/CursebreakerRu/
 | [BetterUI](https://github.com/anfimka/CursebreakerMods/blob/main/mods/BetterUI/README.ru.md) | Характеристики, сравнение экипировки, подсказки способностей и черт, подробности под левым Shift и описания настроек интерфейса |
 | [BuffsReworked](https://github.com/anfimka/CursebreakerMods/blob/main/mods/BuffsReworked/README.ru.md) | Длительность усилений, условия получения бонусов за убийства и правила обновления таймеров |
 | [GatheringSpeed](https://github.com/anfimka/CursebreakerMods/blob/main/mods/GatheringSpeed/README.ru.md) | Описания настроек добычи. Имена параметров остаются английскими |
-
-[KeepInventory](https://github.com/anfimka/CursebreakerMods/blob/main/mods/KeepInventory/README.ru.md) работает на любом языке и не добавляет надписей.
+| [KeepInventory](https://github.com/anfimka/CursebreakerMods/blob/main/mods/KeepInventory/README.ru.md) | Окно смерти и обучающая подсказка о сохранении вещей и экипировки |
 
 Если игра уже на русском, а подсказки модов остались на английском, убедитесь, что рядом с `ModLocalization.dll` есть папка `Mods` со словарями. Для всех модов достаточно одной копии этой DLL.
 

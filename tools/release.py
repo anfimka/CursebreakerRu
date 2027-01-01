@@ -13,7 +13,8 @@ PACKAGES = {
         "Mods/Common.json",
         "Mods/BetterUI.json",
         "Mods/BuffsReworked.json",
-        "Mods/GatheringSpeed.json"
+        "Mods/GatheringSpeed.json",
+        "Mods/KeepInventory.json"
     ]
 }
 

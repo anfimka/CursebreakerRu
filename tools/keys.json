@@ -426,5 +426,10 @@
     "LimitHelp": [],
     "RateHelp": [],
     "TunnelHelp": []
+  },
+  "KeepInventory.json": {
+    "Equipment": [],
+    "Inventory": [],
+    "Tutorial": []
   }
 }
